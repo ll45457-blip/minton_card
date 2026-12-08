@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>이승현 | 배드민턴 디지털 명함 (@s_h_minton)</title>
+<meta name="description" content="Team.SN · 테크니스트(@technist) 공식 스폰 · 광주·성남·용인에서 배드민턴칩니다. 게스트·교류전·협업 DM 환영.">
+<meta name="theme-color" content="#07131f">
+<link rel="canonical" href="https://ll45457-blip.github.io/minton_card/">
+
+<!-- Open Graph (카카오톡 · 인스타그램 링크 미리보기) -->
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="이승현 배드민턴 디지털 명함">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="이승현 | 배드민턴 디지털 명함 (@s_h_minton)">
+<meta property="og:description" content="Team.SN · 테크니스트(@technist) 공식 스폰 · 광주·성남·용인">
+<meta property="og:url" content="https://ll45457-blip.github.io/minton_card/">
+<meta property="og:image" content="https://ll45457-blip.github.io/minton_card/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="이승현 배드민턴 디지털 명함 - TECHNIST SPONSORED">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="이승현 | 배드민턴 디지털 명함 (@s_h_minton)">
+<meta name="twitter:description" content="Team.SN · 테크니스트(@technist) 공식 스폰 · 광주·성남·용인">
+<meta name="twitter:image" content="https://ll45457-blip.github.io/minton_card/og-card.png">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307131f'/%3E%3Cpath d='M24 16 L40 16 L34 36 L30 36 Z' fill='none' stroke='%23a3e635' stroke-width='3' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='44' r='6' fill='%23a3e635'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.css">
+
+<style>
+  :root {
+    --bg: #f3f5f8;
+    --surface: #ffffff;
+    --surface-2: #edf1f5;
+    --text: #0f172a;
+    --muted: #5b677a;
+    --border: rgba(15, 23, 42, 0.08);
+    --card-bg: linear-gradient(145deg, #06131f 0%, #0d2136 55%, #082b26 100%);
+    --accent: #a3e635;
+    --accent-ink: #0a1405;
+    --mint: #2dd4bf;
+    --shadow: 0 18px 40px rgba(9, 17, 34, 0.16);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #080d16;
+      --surface: #111927;
+      --surface-2: #182334;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --border: rgba(255, 255, 255, 0.09);
+      --shadow: 0 20px 48px rgba(0, 0, 0, 0.55);
+    }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", system-ui, sans-serif;
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 520px; margin: 0 auto; padding: 16px 16px calc(28px + env(safe-area-inset-bottom)); }
+  @media (min-width: 820px) {
+    .wrap { max-width: 880px; padding-top: 28px; }
+    .grid-desktop { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 22px; align-items: start; }
+  }
+
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+  .brand-tag {
+    display: inline-flex; align-items: center; gap: 7px;
+    font-weight: 700; font-size: 11.5px; letter-spacing: 0.1em;
+    color: var(--muted); text-transform: uppercase;
+  }
+  .dot-live { width: 7px; height: 7px; border-radius: 50%; background: #22c55e; box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.18); }
+  .top-actions { display: inline-flex; gap: 6px; }
+  .chip-btn {
+    border: 1px solid var(--border); background: var(--surface); color: var(--text);
+    border-radius: 999px; padding: 7px 12px; font-size: 12px; font-weight: 600;
+    cursor: pointer; display: inline-flex; align-items: center; gap: 4px;
+    font-family: inherit;
+  }
+  .chip-btn:active { transform: scale(0.97); }
+
+  /* 3D Flip Card */
+  .card-stage { perspective: 1200px; margin-bottom: 14px; }
+  .flip-card {
+    position: relative; width: 100%; min-height: 252px;
+    transform-style: preserve-3d;
+    transition: transform 0.62s cubic-bezier(0.22, 1, 0.36, 1);
+    cursor: pointer;
+  }
+  .flip-card.is-flipped { transform: rotateY(180deg); }
+  .face {
+    position: relative; width: 100%; min-height: 252px;
+    backface-visibility: hidden; -webkit-backface-visibility: hidden;
+    border-radius: 22px; padding: 20px 20px 18px; box-shadow: var(--shadow); overflow: hidden;
+  }
+  .face-front { background: var(--card-bg); color: #f8fafc; border: 1px solid rgba(255,255,255,0.12); display: flex; flex-direction: column; justify-content: space-between; }
+  .court-lines { position: absolute; inset: 0; pointer-events: none; opacity: 0.13; }
+  .glow-orb {
+    position: absolute; width: 210px; height: 210px; right: -60px; top: -60px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(163,230,53,0.34), transparent 70%); pointer-events: none;
+  }
+  .card-head { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 12px; z-index: 1; }
+  .badge-sponsor {
+    display: inline-flex; align-items: center; gap: 5px;
+    background: rgba(163,230,53,0.14); border: 1px solid rgba(163,230,53,0.42); color: #d9f99d;
+    font-weight: 700; font-size: 11px; letter-spacing: 0.09em; padding: 4px 10px; border-radius: 999px;
+  }
+  .flip-hint { font-size: 11.5px; color: rgba(248,250,252,0.65); }
+  .profile-row { position: relative; z-index: 1; display: flex; align-items: center; gap: 14px; margin: 16px 0 14px; }
+  .avatar {
+    width: 72px; height: 72px; border-radius: 50%; object-fit: cover;
+    border: 2.5px solid var(--accent); box-shadow: 0 6px 18px rgba(0,0,0,0.35); flex-shrink: 0;
+  }
+  .name-block h1 { margin: 0; font-size: 21px; font-weight: 800; letter-spacing: -0.02em; color: #ffffff; }
+  .name-block h1 span { font-weight: 500; opacity: 0.78; font-size: 15px; }
+  .handle { font-size: 13px; color: var(--mint); margin-top: 2px; font-weight: 600; letter-spacing: 0.02em; }
+  .sub-meta { font-size: 12.5px; color: rgba(248,250,252,0.78); margin-top: 4px; }
+  .card-stats {
+    position: relative; z-index: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+    padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.12);
+  }
+  .stat-item .k { font-size: 10.5px; color: rgba(248,250,252,0.6); display: block; }
+  .stat-item .v { font-size: 12.5px; font-weight: 700; color: #ffffff; margin-top: 1px; display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  .face-back {
+    position: absolute; inset: 0; transform: rotateY(180deg);
+    background: #ffffff; color: #0f172a; border: 1px solid rgba(15,23,42,0.1);
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  }
+  .back-left { display: flex; flex-direction: column; justify-content: space-between; height: 100%; min-width: 0; }
+  .sn-logo-mini { width: 112px; height: auto; border-radius: 8px; display: block; }
+  .back-copy { margin-top: 10px; }
+  .back-copy strong { display: block; font-size: 15px; font-weight: 800; }
+  .back-copy span { display: block; font-size: 12px; color: #475569; margin-top: 3px; }
+  .qr-box { flex-shrink: 0; text-align: center; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; padding: 8px; }
+  .qr-box img { width: 122px; height: 122px; display: block; border-radius: 6px; }
+  .qr-box small { display: block; margin-top: 4px; font-size: 10px; color: #334155; letter-spacing: 0.04em; }
+
+  .cta-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 16px; }
+  .btn-primary, .btn-secondary {
+    display: flex; align-items: center; justify-content: center; gap: 7px; text-decoration: none;
+    font-weight: 700; font-size: 14px; padding: 13px 12px; border-radius: 14px; transition: transform 0.12s ease;
+  }
+  .btn-primary:active, .btn-secondary:active { transform: scale(0.98); }
+  .btn-primary { background: var(--accent); color: var(--accent-ink); }
+  .btn-secondary { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+
+  .panel { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 14px 16px; margin-bottom: 12px; }
+  .panel-title { font-size: 12px; font-weight: 700; color: var(--muted); letter-spacing: 0.04em; margin: 0 0 10px; text-transform: uppercase; }
+  .link-list { display: flex; flex-direction: column; gap: 8px; }
+  .link-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 11px 12px; border-radius: 12px; background: var(--surface-2); text-decoration: none; color: var(--text);
+  }
+  .link-row .left { display: flex; align-items: center; gap: 10px; min-width: 0; }
+  .link-ico { width: 34px; height: 34px; border-radius: 10px; background: var(--surface); display: grid; place-items: center; font-size: 17px; flex-shrink: 0; }
+  .link-txt strong { display: block; font-size: 14px; font-weight: 700; }
+  .link-txt span { display: block; font-size: 11.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .arrow { color: var(--muted); font-size: 15px; flex-shrink: 0; }
+
+  .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .info-cell { background: var(--surface-2); border-radius: 12px; padding: 10px 12px; }
+  .info-cell .lbl { font-size: 11px; color: var(--muted); display: block; }
+  .info-cell .val { font-size: 13px; font-weight: 700; margin-top: 2px; display: block; }
+
+  .foot { text-align: center; font-size: 11.5px; color: var(--muted); margin: 6px 0 0; }
+
+  /* QR Modal */
+  .modal {
+    position: fixed; inset: 0; background: rgba(6,10,18,0.82); backdrop-filter: blur(6px);
+    display: none; align-items: center; justify-content: center; padding: 20px; z-index: 50;
+  }
+  .modal.open { display: flex; }
+  .modal-box { width: 100%; max-width: 330px; background: #ffffff; color: #0f172a; border-radius: 24px; padding: 22px; text-align: center; }
+  .modal-box img.qr-big { width: 220px; height: 220px; display: block; margin: 12px auto; }
+  .modal-close { margin-top: 10px; width: 100%; padding: 12px; border: none; border-radius: 12px; background: #0f172a; color: #ffffff; font-weight: 700; font-size: 14px; cursor: pointer; font-family: inherit; }
+
+  .toast {
+    position: fixed; left: 50%; bottom: calc(28px + env(safe-area-inset-bottom)); transform: translateX(-50%) translateY(20px);
+    background: #0f172a; color: #fff; font-size: 13px; font-weight: 600; padding: 11px 18px; border-radius: 999px;
+    opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease; z-index: 60;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <div class="brand-tag"><span class="dot-live"></span> DIGITAL BADMINTON CARD</div>
+    <div class="top-actions">
+      <button type="button" class="chip-btn" id="openQrBtn">▣ QR 크게</button>
+      <button type="button" class="chip-btn" id="copyBtn">🔗 링크 복사</button>
+    </div>
+  </div>
+
+  <div class="grid-desktop">
+    <div>
+      <div class="card-stage">
+        <div class="flip-card" id="flipCard" role="button" tabindex="0" aria-label="명함 앞뒷면 전환">
+          <div class="face face-front">
+            <svg class="court-lines" viewBox="0 0 400 240" preserveAspectRatio="none" aria-hidden="true">
+              <rect x="18" y="16" width="364" height="208" fill="none" stroke="#ffffff" stroke-width="2"/>
+              <line x1="200" y1="16" x2="200" y2="224" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="5 4"/>
+              <line x1="18" y1="44" x2="382" y2="44" stroke="#ffffff" stroke-width="1.2"/>
+              <line x1="18" y1="196" x2="382" y2="196" stroke="#ffffff" stroke-width="1.2"/>
+              <line x1="125" y1="16" x2="125" y2="224" stroke="#ffffff" stroke-width="1.2"/>
+              <line x1="275" y1="16" x2="275" y2="224" stroke="#ffffff" stroke-width="1.2"/>
+            </svg>
+            <div class="glow-orb"></div>
+
+            <div class="card-head">
+              <span class="badge-sponsor">🏸 TECHNIST SPONSORED</span>
+              <span class="flip-hint">탭해서 QR 보기 ↻</span>
+            </div>
+
+            <div class="profile-row">
+              <img class="avatar" src="profile.png" alt="이승현 프로필 사진">
+              <div class="name-block">
+                <h1>이승현 <span>| 배드민턴</span></h1>
+                <div class="handle">@s_h_minton</div>
+                <div class="sub-meta">📍 광주 · 성남 · 용인</div>
+              </div>
+            </div>
+
+            <div class="card-stats">
+              <div class="stat-item"><span class="k">소속 팀</span><span class="v">@team.technist_sn</span></div>
+              <div class="stat-item"><span class="k">공식 스폰</span><span class="v">@technist</span></div>
+              <div class="stat-item"><span class="k">활동 지역</span><span class="v">광주·성남·용인</span></div>
+            </div>
+          </div>
+
+          <div class="face face-back">
+            <div class="back-left">
+              <div>
+                <img class="sn-logo-mini" src="team-sn-logo.jpg" alt="Team.SN SEONGNAM 로고">
+                <div class="back-copy">
+                  <strong>@s_h_minton</strong>
+                  <span>스캔해서 인스타 팔로우<br>게스트 · 교류전 · 협업 DM 환영</span>
+                </div>
+              </div>
+              <span style="font-size:11px;color:#64748b;">탭해서 앞면으로 ↻</span>
+            </div>
+            <div class="qr-box">
+              <img src="qr_ig.png" alt="인스타그램 QR 코드">
+              <small>SCAN IG</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cta-grid">
+        <a class="btn-primary" href="https://www.instagram.com/s_h_minton" target="_blank" rel="noopener">📸 인스타 팔로우</a>
+        <a class="btn-secondary" href="https://www.instagram.com/team.technist_sn" target="_blank" rel="noopener">🥇 팀 SN 구경가기</a>
+      </div>
+    </div>
+
+    <div>
+      <div class="panel">
+        <div class="panel-title">Links &amp; Channels</div>
+        <div class="link-list">
+          <a class="link-row" href="https://link.inpock.co.kr/item_more" target="_blank" rel="noopener">
+            <div class="left">
+              <div class="link-ico">✨</div>
+              <div class="link-txt">
+                <strong>꿀템 모음</strong>
+                <span>link.inpock.co.kr/item_more</span>
+              </div>
+            </div>
+            <span class="arrow">↗</span>
+          </a>
+          <a class="link-row" href="https://m.blog.naver.com/sri05215" target="_blank" rel="noopener">
+            <div class="left">
+              <div class="link-ico">🍀</div>
+              <div class="link-txt">
+                <strong>꿀팁 블로그</strong>
+                <span>m.blog.naver.com/sri05215</span>
+              </div>
+            </div>
+            <span class="arrow">↗</span>
+          </a>
+          <a class="link-row" href="https://www.instagram.com/technist" target="_blank" rel="noopener">
+            <div class="left">
+              <div class="link-ico">🏸</div>
+              <div class="link-txt">
+                <strong>공식 스폰 · 테크니스트</strong>
+                <span>@technist</span>
+              </div>
+            </div>
+            <span class="arrow">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">Team Schedule</div>
+        <div class="info-grid">
+          <div class="info-cell">
+            <span class="lbl">주중 정모</span>
+            <span class="val">화·목 19:00~22:00</span>
+          </div>
+          <div class="info-cell">
+            <span class="lbl">주말 정모</span>
+            <span class="val">일 18:00~21:00 (에이트)</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="foot">Team.SN SEONGNAM · TECHNIST SPONSORED</p>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="qrModal">
+  <div class="modal-box">
+    <div style="font-weight:800;font-size:17px;">이승현 | @s_h_minton</div>
+    <div style="font-size:12.5px;color:#475569;margin-top:2px;">카메라로 찍으면 인스타그램으로 바로 열려요</div>
+    <img class="qr-big" src="qr_ig.png" alt="인스타그램 큰 QR">
+    <div style="font-size:12px;color:#64748b;">Team.SN · @technist</div>
+    <button type="button" class="modal-close" id="closeQrBtn">닫기</button>
+  </div>
+</div>
+
+<div class="toast" id="toast">링크가 복사됐어요</div>
+
+<script>
+  const flipCard = document.getElementById('flipCard');
+  const qrModal = document.getElementById('qrModal');
+  const toast = document.getElementById('toast');
+
+  flipCard.addEventListener('click', () => flipCard.classList.toggle('is-flipped'));
+  flipCard.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      flipCard.classList.toggle('is-flipped');
+    }
+  });
+
+  document.getElementById('openQrBtn').addEventListener('click', () => qrModal.classList.add('open'));
+  document.getElementById('closeQrBtn').addEventListener('click', () => qrModal.classList.remove('open'));
+  qrModal.addEventListener('click', (e) => { if (e.target === qrModal) qrModal.classList.remove('open'); });
+
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(() => toast.classList.remove('show'), 1800);
+  }
+
+  document.getElementById('copyBtn').addEventListener('click', async () => {
+    const url = location.href;
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(url);
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      }
+      showToast('링크가 복사됐어요');
+    } catch (err) {
+      showToast('복사가 안 되면 주소창 링크를 길게 눌러 복사해 주세요');
+    }
+  });
+</script>
+</body>
+</html>
