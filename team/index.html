@@ -110,11 +110,14 @@
   }
   .card-head { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 8px; z-index: 1; }
   .badge-sponsor {
-    display: inline-flex; align-items: center; gap: 5px;
+    display: inline-flex; align-items: center; gap: 6px;
     background: rgba(163,230,53,0.14); border: 1px solid rgba(163,230,53,0.42); color: #d9f99d;
-    font-weight: 700; font-size: 9.5px; letter-spacing: 0.09em; padding: 4px 9px; border-radius: 999px;
-    white-space: nowrap;
+    padding: 4px 10px 4px 8px; border-radius: 12px; white-space: nowrap;
   }
+  .badge-sponsor .bs-txt { display: flex; flex-direction: column; line-height: 1.1; }
+  .badge-sponsor .bs-1 { font-weight: 800; font-size: 9.5px; letter-spacing: 0.12em; }
+  .badge-sponsor .bs-2 { font-weight: 600; font-size: 7.5px; letter-spacing: 0.10em; opacity: 0.82; margin-top: 1px; }
+  .badge-sponsor .bs-ico { font-size: 11px; }
   .flip-hint { font-size: 10.5px; color: rgba(248,250,252,0.62); white-space: nowrap; }
 
   .hero-row { position: relative; z-index: 1; display: flex; align-items: center; gap: 14px; margin: 14px 0 10px; }
@@ -158,6 +161,12 @@
   .qr-box { flex-shrink: 0; text-align: center; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; padding: 7px; }
   .qr-box img { width: 112px; height: 112px; display: block; border-radius: 6px; }
   .qr-box small { display: block; margin-top: 3px; font-size: 9px; color: #334155; letter-spacing: 0.05em; font-weight: 700; }
+  @media (max-width: 430px) {
+    .logo-plate img { width: 64px; }
+    .name-block h1 span { font-size: 10.5px; letter-spacing: 0.10em; }
+    .flip-hint { font-size: 9.5px; }
+  }
+
   .back-mid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 14px; }
   .bm-cell { background: #f1f5f9; border-radius: 12px; padding: 8px 10px; }
   .bm-cell span { display: block; font-size: 9.5px; color: #64748b; letter-spacing: 0.02em; }
@@ -299,7 +308,7 @@
             <div class="glow-orb"></div>
 
             <div class="card-head">
-              <span class="badge-sponsor">🏸 TECHNIST OFFICIAL SPONSOR</span>
+              <span class="badge-sponsor"><span class="bs-ico">🏸</span><span class="bs-txt"><span class="bs-1">TECHNIST</span><span class="bs-2">OFFICIAL SPONSOR</span></span></span>
               <span class="flip-hint">탭해서 QR 보기 ↻</span>
             </div>
 
