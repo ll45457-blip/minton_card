@@ -205,6 +205,13 @@
   }
   .note { font-size: 10.5px; color: var(--muted); margin: 8px 2px 0; }
 
+  .url-fallback {
+    display: none; margin-bottom: 12px; background: var(--surface-2); border: 1px solid var(--border);
+    border-radius: 12px; padding: 10px 12px; font-size: 12px; color: var(--text); word-break: break-all;
+    user-select: text; -webkit-user-select: text;
+  }
+  .url-fallback.show { display: block; }
+
   .foot { text-align: center; font-size: 11px; color: var(--muted); margin: 4px 0 0; }
 
   /* QR Modal */
@@ -267,7 +274,7 @@
 
             <div class="card-stats">
               <div class="stat-item hl"><span class="k">급수 · 포지션</span><span class="v">전국 A조 · 남복 위주</span></div>
-              <div class="stat-item hl"><span class="k">주 장비</span><span class="v">테크니스트 Fire-T1</span></div>
+              <div class="stat-item hl"><span class="k">주 장비</span><span class="v">테크니스트 Fire-T1 라켓</span></div>
               <div class="stat-item"><span class="k">소속 팀</span><span class="v">@team.technist_sn</span></div>
               <div class="stat-item"><span class="k">공식 스폰</span><span class="v">@technist</span></div>
             </div>
@@ -303,6 +310,7 @@
         <span class="oc-left">💬 오픈채팅</span>
         <span class="oc-wait">링크 준비 중</span>
       </a>
+      <div class="url-fallback" id="urlFallback"></div>
     </div>
 
     <div>
@@ -440,24 +448,32 @@
     }
   });
 
+  const SHARE_URL = 'https://ll45457-blip.github.io/minton_card/';
+  const urlFallback = document.getElementById('urlFallback');
+
   document.getElementById('copyBtn').addEventListener('click', async () => {
-    const url = location.href;
     try {
       if (navigator.clipboard && window.isSecureContext) {
-        await navigator.clipboard.writeText(url);
-      } else {
-        const ta = document.createElement('textarea');
-        ta.value = url;
-        ta.style.position = 'fixed';
-        ta.style.opacity = '0';
-        document.body.appendChild(ta);
-        ta.select();
-        document.execCommand('copy');
-        document.body.removeChild(ta);
+        await navigator.clipboard.writeText(SHARE_URL);
+        urlFallback.classList.remove('show');
+        showToast('링크가 복사됐어요');
+        return;
       }
+      const ta = document.createElement('textarea');
+      ta.value = SHARE_URL;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      const ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      if (!ok) throw new Error('copy failed');
+      urlFallback.classList.remove('show');
       showToast('링크가 복사됐어요');
     } catch (err) {
-      showToast('복사가 안 되면 주소창 링크를 길게 눌러 복사해 주세요');
+      urlFallback.textContent = SHARE_URL;
+      urlFallback.classList.add('show');
+      showToast('아래 링크를 길게 눌러 복사해 주세요');
     }
   });
 </script>
